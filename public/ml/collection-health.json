@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "source": "wiener-linien",
-  "observedAt": 1795867920348,
+  "observedAt": 1795954768749,
   "status": "ok",
   "stationsRequested": 469,
   "stationsSuccessful": 469,
   "batchesFailed": 0,
   "failedBatches": [],
-  "rowsCollected": 831,
-  "liveRows": 831,
+  "rowsCollected": 619,
+  "liveRows": 619,
   "incidentsAvailable": true,
   "newsAvailable": true
 }
