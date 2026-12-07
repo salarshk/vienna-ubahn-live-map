@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "target": "Final Wiener Linien reported delay, in minutes, near departure",
-  "observationCount": 1550105,
+  "observationCount": 1550329,
   "labelledJourneyCount": 293685,
   "dataDays": 31,
-  "coverageHours": 721,
-  "firstObservation": "2026-11-06T11:14:24.225Z",
-  "lastObservation": "2026-12-06T12:15:25.258Z",
+  "coverageHours": 723.4,
+  "firstObservation": "2026-11-07T10:33:20.051Z",
+  "lastObservation": "2026-12-07T13:58:15.129Z",
   "requirements": {
     "minimumDays": 7,
     "minimumCoverageHours": 144,
@@ -48,13 +48,13 @@
     "maxAgeHours": 36,
     "maxMaeMinutes": 10,
     "maxRmseMinutes": 15,
-    "evaluatedAt": "2026-12-06T12:18:00.171Z",
+    "evaluatedAt": "2026-12-07T14:54:39.851Z",
     "beatsBaseline": true,
     "rollbackActive": false
   },
   "status": "ready",
   "validationStage": "validated",
-  "trainedAt": "2026-12-06T12:18:00.171Z",
+  "trainedAt": "2026-12-07T14:54:39.851Z",
   "algorithm": "Ridge regression",
   "split": {
     "method": "Chronological split by whole calendar days; the newest 20% of days are test-only",
