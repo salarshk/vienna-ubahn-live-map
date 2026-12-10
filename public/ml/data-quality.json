@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T15:02:58.652Z",
-  "status": "healthy",
+  "generatedAt": "2026-12-10T19:46:56.040Z",
+  "status": "watch",
   "sources": {
     "ubahn": {
       "files": 51,
-      "rows": 1541893,
+      "rows": 1561640,
       "stations": 99,
-      "liveRows": 1541893,
-      "earliest": 1794134756871,
-      "latest": 1796741937266,
-      "ageMinutes": 4
-    },
-    "workerSnapshots": {
-      "snapshots": 5434,
-      "rows": 7028077,
-      "earliest": 1794969942515,
-      "latest": 1796741739222,
+      "liveRows": 1561640,
+      "earliest": 1794310449674,
+      "latest": 1796931568561,
       "ageMinutes": 7
     },
+    "workerSnapshots": {
+      "snapshots": 5491,
+      "rows": 7103230,
+      "earliest": 1795142740336,
+      "latest": 1796931339205,
+      "ageMinutes": 11
+    },
     "mobilityContextWorker": {
-      "snapshots": 19043,
+      "snapshots": 19673,
       "rows": 0,
       "earliest": 1790952036650,
-      "latest": 1796741276570,
-      "ageMinutes": 15
+      "latest": 1796930276638,
+      "ageMinutes": 29
     },
     "mobilityContextCollector": {
-      "snapshots": 73,
+      "snapshots": 75,
       "rows": 0,
       "earliest": null,
       "latest": null,
@@ -40,7 +40,7 @@
       "liveRows": 0,
       "earliest": 1788998400000,
       "latest": 1791414000000,
-      "ageMinutes": 88803
+      "ageMinutes": 91967
     },
     "sbahn": {
       "status": "blocked-live-source",
@@ -51,17 +51,19 @@
     "status": "ok",
     "stationsRequested": 469,
     "stationsSuccessful": 469,
-    "rowsCollected": 805
+    "rowsCollected": 560
   },
   "labels": {
-    "delayActual": 1541893,
+    "delayActual": 1561640,
     "trafficJam": 0,
-    "incidentContext": 16083,
+    "incidentContext": 16577,
     "exactGps": 0,
-    "crowdProxy": 1541893,
+    "crowdProxy": 1561640,
     "cancellation": "not available",
     "transferOutcome": "not available",
     "eventAttendance": "not available"
   },
-  "warnings": []
+  "warnings": [
+    "mobility context is older than 20 minutes"
+  ]
 }
