@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "target": "Final Wiener Linien reported delay, in minutes, near departure",
-  "observationCount": 1561640,
-  "labelledJourneyCount": 297382,
+  "observationCount": 1560594,
+  "labelledJourneyCount": 296859,
   "dataDays": 31,
-  "coverageHours": 728.1,
-  "firstObservation": "2026-11-10T11:34:09.674Z",
-  "lastObservation": "2026-12-10T19:39:28.561Z",
+  "coverageHours": 728.7,
+  "firstObservation": "2026-11-11T11:23:32.755Z",
+  "lastObservation": "2026-12-11T20:05:19.722Z",
   "requirements": {
     "minimumDays": 7,
     "minimumCoverageHours": 144,
@@ -39,7 +39,7 @@
   "labelQuality": {
     "officialDelayField": "officialDelaySeconds",
     "source": "Wiener Linien timeReal minus timePlanned near departure",
-    "officialLabelledJourneys": 297382,
+    "officialLabelledJourneys": 296859,
     "fallbackLabelledJourneys": 0
   },
   "monitoring": {
@@ -52,9 +52,9 @@
   "status": "ready",
   "validationStage": "validated",
   "algorithm": "residual-ridge-ensemble",
-  "trainedAt": "2026-12-10T19:46:40.022Z",
+  "trainedAt": "2026-12-11T20:08:04.724Z",
   "deployed": true,
-  "trainedThrough": "2026-12-05T23:59:30.000Z",
+  "trainedThrough": "2026-12-06T23:48:00.000Z",
   "featureNames": [
     "intercept",
     "currentDelayMinutes",
@@ -86,44 +86,12 @@
       "scale": 1
     },
     {
-      "mean": 1.79631389,
-      "scale": 5.07732873
+      "mean": 1.76398889,
+      "scale": 5.13012372
     },
     {
-      "mean": 7.86613611,
-      "scale": 1.66054073
-    },
-    {
-      "mean": 0,
-      "scale": 1
-    },
-    {
-      "mean": 0,
-      "scale": 1
-    },
-    {
-      "mean": 0,
-      "scale": 1
-    },
-    {
-      "mean": 0,
-      "scale": 1
-    },
-    {
-      "mean": 0,
-      "scale": 1
-    },
-    {
-      "mean": 0,
-      "scale": 1
-    },
-    {
-      "mean": 0.00216667,
-      "scale": 0.05318495
-    },
-    {
-      "mean": 0.00033333,
-      "scale": 0.01825438
+      "mean": 7.86405833,
+      "scale": 1.65871179
     },
     {
       "mean": 0,
@@ -150,54 +118,86 @@
       "scale": 1
     },
     {
-      "mean": 29.0060106,
-      "scale": 121.14688748
+      "mean": 0.00283333,
+      "scale": 0.06448751
     },
     {
-      "mean": 64.63349282,
-      "scale": 27.01271806
-    },
-    {
-      "mean": 14.37379394,
-      "scale": 41.57653562
-    },
-    {
-      "mean": 1.99420556,
-      "scale": 4.98014252
+      "mean": 0.00066667,
+      "scale": 0.02581128
     },
     {
       "mean": 0,
       "scale": 1
     },
     {
-      "mean": 0.77982076,
-      "scale": 3.24143716
+      "mean": 0,
+      "scale": 1
+    },
+    {
+      "mean": 0,
+      "scale": 1
+    },
+    {
+      "mean": 0,
+      "scale": 1
+    },
+    {
+      "mean": 0,
+      "scale": 1
+    },
+    {
+      "mean": 0,
+      "scale": 1
+    },
+    {
+      "mean": 29.4298262,
+      "scale": 125.62583283
+    },
+    {
+      "mean": 64.59473829,
+      "scale": 26.90616304
+    },
+    {
+      "mean": 14.10105546,
+      "scale": 41.79749298
+    },
+    {
+      "mean": 1.96241111,
+      "scale": 5.03600182
+    },
+    {
+      "mean": 0,
+      "scale": 1
+    },
+    {
+      "mean": 0.7582625,
+      "scale": 3.21298609
     }
   ],
   "weights": [
-    0.43183192,
-    -0.57571153,
-    2.75514423,
-    -0.05726926,
-    -0.2421466,
-    0.01144073,
-    -0.18601365,
+    0.386045,
+    -0.65199506,
+    2.53493535,
+    -0.0296864,
+    -0.16502152,
+    -0.00312138,
+    -0.22562782,
     0,
-    0.01816438,
-    -0.01382684,
-    -0.001134,
-    -0.0000207,
-    0.11238189,
-    -0.01629027,
-    -0.16231104,
-    -0.19117303,
-    0.25739245,
-    -0.6114022,
-    -2.59228202,
-    -0.09665956,
-    1.25473879,
-    1.46367858,
-    -0.03918142
+    0.05356049,
+    -0.01559446,
+    -0.01138891,
+    0.13959882,
+    -0.05856288,
+    0.06023087,
+    -0.16353363,
+    -0.1922709,
+    0.35413654,
+    -0.77116146,
+    -2.33331855,
+    -0.35624682,
+    1.73757532,
+    1.16212984,
+    -0.06226237
   ],
   "selectedModel": "residual-ridge-ensemble",
   "selectedModelParameters": {
@@ -208,7 +208,7 @@
   "dailyFineTuning": {
     "enabled": true,
     "completedDays": 16,
-    "lastLabelDay": "2026-12-05",
+    "lastLabelDay": "2026-12-06",
     "updateCadence": "once per completed calendar day"
   },
   "predictionRangeMinutes": [
@@ -222,21 +222,21 @@
       "complexity": "linear regularized",
       "metrics": {
         "sampleCount": 1200,
-        "maeMinutes": 0.72,
-        "rmseMinutes": 1.12,
-        "rSquared": 0.897,
-        "withinOneMinutePercent": 80.2,
-        "withinTwoMinutesPercent": 95.7,
+        "maeMinutes": 0.75,
+        "rmseMinutes": 1.49,
+        "rSquared": 0.872,
+        "withinOneMinutePercent": 80.6,
+        "withinTwoMinutesPercent": 94.5,
         "delayedThreeMinutes": {
-          "accuracyPercent": 95.5,
-          "precision": 0.881,
-          "recall": 0.824,
-          "f1": 0.852,
+          "accuracyPercent": 93.3,
+          "precision": 0.838,
+          "recall": 0.789,
+          "f1": 0.813,
           "confusionMatrix": {
-            "truePositive": 155,
-            "trueNegative": 991,
-            "falsePositive": 21,
-            "falseNegative": 33
+            "truePositive": 176,
+            "trueNegative": 943,
+            "falsePositive": 34,
+            "falseNegative": 47
           }
         }
       },
@@ -249,21 +249,21 @@
       "complexity": "baseline correction, λ=0.25, blend=0.5",
       "metrics": {
         "sampleCount": 1200,
-        "maeMinutes": 0.68,
-        "rmseMinutes": 1.15,
-        "rSquared": 0.892,
-        "withinOneMinutePercent": 82,
-        "withinTwoMinutesPercent": 95.1,
+        "maeMinutes": 0.72,
+        "rmseMinutes": 1.52,
+        "rSquared": 0.865,
+        "withinOneMinutePercent": 82.3,
+        "withinTwoMinutesPercent": 94.1,
         "delayedThreeMinutes": {
-          "accuracyPercent": 95.5,
-          "precision": 0.941,
-          "recall": 0.761,
-          "f1": 0.841,
+          "accuracyPercent": 93.9,
+          "precision": 0.921,
+          "recall": 0.735,
+          "f1": 0.818,
           "confusionMatrix": {
-            "truePositive": 143,
-            "trueNegative": 1003,
-            "falsePositive": 9,
-            "falseNegative": 45
+            "truePositive": 164,
+            "trueNegative": 963,
+            "falsePositive": 14,
+            "falseNegative": 59
           }
         }
       },
@@ -273,24 +273,24 @@
     {
       "id": "isotonic-delay-calibration",
       "name": "Isotonic delay calibration",
-      "complexity": "monotone non-parametric, blend=0.4",
+      "complexity": "monotone non-parametric, blend=0.15",
       "metrics": {
         "sampleCount": 1200,
-        "maeMinutes": 0.71,
-        "rmseMinutes": 1.21,
-        "rSquared": 0.881,
-        "withinOneMinutePercent": 79.8,
-        "withinTwoMinutesPercent": 93.3,
+        "maeMinutes": 0.77,
+        "rmseMinutes": 1.62,
+        "rSquared": 0.848,
+        "withinOneMinutePercent": 78.7,
+        "withinTwoMinutesPercent": 91.9,
         "delayedThreeMinutes": {
-          "accuracyPercent": 95,
-          "precision": 0.938,
-          "recall": 0.729,
-          "f1": 0.82,
+          "accuracyPercent": 93.6,
+          "precision": 0.974,
+          "recall": 0.673,
+          "f1": 0.796,
           "confusionMatrix": {
-            "truePositive": 137,
-            "trueNegative": 1003,
-            "falsePositive": 9,
-            "falseNegative": 51
+            "truePositive": 150,
+            "trueNegative": 973,
+            "falsePositive": 4,
+            "falseNegative": 73
           }
         }
       },
@@ -300,24 +300,24 @@
     {
       "id": "isotonic-daily-finetuned",
       "name": "Isotonic + daily fine-tuning",
-      "complexity": "daily recency correction, decay=0.85, blend=0.25",
+      "complexity": "daily recency correction, decay=0.7, blend=0.5",
       "metrics": {
         "sampleCount": 1200,
-        "maeMinutes": 0.71,
-        "rmseMinutes": 1.19,
-        "rSquared": 0.885,
-        "withinOneMinutePercent": 80.8,
-        "withinTwoMinutesPercent": 93.9,
+        "maeMinutes": 0.75,
+        "rmseMinutes": 1.56,
+        "rSquared": 0.858,
+        "withinOneMinutePercent": 80.2,
+        "withinTwoMinutesPercent": 92.8,
         "delayedThreeMinutes": {
-          "accuracyPercent": 95.1,
-          "precision": 0.939,
-          "recall": 0.734,
-          "f1": 0.824,
+          "accuracyPercent": 93.7,
+          "precision": 0.935,
+          "recall": 0.709,
+          "f1": 0.806,
           "confusionMatrix": {
-            "truePositive": 138,
-            "trueNegative": 1003,
-            "falsePositive": 9,
-            "falseNegative": 50
+            "truePositive": 158,
+            "trueNegative": 966,
+            "falsePositive": 11,
+            "falseNegative": 65
           }
         }
       },
@@ -330,21 +330,21 @@
       "complexity": "calibration + residual blend, isotonic weight=0",
       "metrics": {
         "sampleCount": 1200,
-        "maeMinutes": 0.68,
-        "rmseMinutes": 1.15,
-        "rSquared": 0.892,
-        "withinOneMinutePercent": 82,
-        "withinTwoMinutesPercent": 95.1,
+        "maeMinutes": 0.72,
+        "rmseMinutes": 1.52,
+        "rSquared": 0.865,
+        "withinOneMinutePercent": 82.3,
+        "withinTwoMinutesPercent": 94.1,
         "delayedThreeMinutes": {
-          "accuracyPercent": 95.5,
-          "precision": 0.941,
-          "recall": 0.761,
-          "f1": 0.841,
+          "accuracyPercent": 93.9,
+          "precision": 0.921,
+          "recall": 0.735,
+          "f1": 0.818,
           "confusionMatrix": {
-            "truePositive": 143,
-            "trueNegative": 1003,
-            "falsePositive": 9,
-            "falseNegative": 45
+            "truePositive": 164,
+            "trueNegative": 963,
+            "falsePositive": 14,
+            "falseNegative": 59
           }
         }
       },
@@ -357,25 +357,25 @@
       "complexity": "sparse regularized linear",
       "metrics": {
         "sampleCount": 1200,
-        "maeMinutes": 0.73,
-        "rmseMinutes": 1.13,
-        "rSquared": 0.897,
-        "withinOneMinutePercent": 79.6,
-        "withinTwoMinutesPercent": 95.6,
+        "maeMinutes": 0.75,
+        "rmseMinutes": 1.49,
+        "rSquared": 0.872,
+        "withinOneMinutePercent": 79.2,
+        "withinTwoMinutesPercent": 94.4,
         "delayedThreeMinutes": {
-          "accuracyPercent": 95.4,
-          "precision": 0.88,
-          "recall": 0.819,
-          "f1": 0.848,
+          "accuracyPercent": 93.3,
+          "precision": 0.842,
+          "recall": 0.789,
+          "f1": 0.815,
           "confusionMatrix": {
-            "truePositive": 154,
-            "trueNegative": 991,
-            "falsePositive": 21,
-            "falseNegative": 34
+            "truePositive": 176,
+            "trueNegative": 944,
+            "falsePositive": 33,
+            "falseNegative": 47
           }
         }
       },
-      "beatsLiveBaseline": false,
+      "beatsLiveBaseline": true,
       "deployed": false
     },
     {
@@ -384,21 +384,21 @@
       "complexity": "32 bagged depth-3 trees",
       "metrics": {
         "sampleCount": 1200,
-        "maeMinutes": 0.88,
-        "rmseMinutes": 1.3,
-        "rSquared": 0.861,
-        "withinOneMinutePercent": 69.8,
-        "withinTwoMinutesPercent": 92.8,
+        "maeMinutes": 0.93,
+        "rmseMinutes": 1.67,
+        "rSquared": 0.838,
+        "withinOneMinutePercent": 70.5,
+        "withinTwoMinutesPercent": 91.3,
         "delayedThreeMinutes": {
-          "accuracyPercent": 95,
-          "precision": 0.938,
-          "recall": 0.729,
-          "f1": 0.82,
+          "accuracyPercent": 93.6,
+          "precision": 0.92,
+          "recall": 0.717,
+          "f1": 0.806,
           "confusionMatrix": {
-            "truePositive": 137,
-            "trueNegative": 1003,
-            "falsePositive": 9,
-            "falseNegative": 51
+            "truePositive": 160,
+            "trueNegative": 963,
+            "falsePositive": 14,
+            "falseNegative": 63
           }
         }
       },
@@ -411,21 +411,21 @@
       "complexity": "40 residual depth-2 trees",
       "metrics": {
         "sampleCount": 1200,
-        "maeMinutes": 1.05,
-        "rmseMinutes": 1.46,
-        "rSquared": 0.826,
-        "withinOneMinutePercent": 57.9,
-        "withinTwoMinutesPercent": 89.8,
+        "maeMinutes": 1.12,
+        "rmseMinutes": 1.89,
+        "rSquared": 0.793,
+        "withinOneMinutePercent": 60.4,
+        "withinTwoMinutesPercent": 88.9,
         "delayedThreeMinutes": {
-          "accuracyPercent": 95.2,
-          "precision": 0.951,
-          "recall": 0.729,
-          "f1": 0.825,
+          "accuracyPercent": 93.2,
+          "precision": 0.967,
+          "recall": 0.655,
+          "f1": 0.781,
           "confusionMatrix": {
-            "truePositive": 137,
-            "trueNegative": 1005,
-            "falsePositive": 7,
-            "falseNegative": 51
+            "truePositive": 146,
+            "trueNegative": 972,
+            "falsePositive": 5,
+            "falseNegative": 77
           }
         }
       },
@@ -438,21 +438,21 @@
       "complexity": "25-neighbour distance model",
       "metrics": {
         "sampleCount": 1200,
-        "maeMinutes": 0.83,
-        "rmseMinutes": 1.28,
-        "rSquared": 0.866,
-        "withinOneMinutePercent": 73.3,
-        "withinTwoMinutesPercent": 92.3,
+        "maeMinutes": 0.9,
+        "rmseMinutes": 1.6,
+        "rSquared": 0.851,
+        "withinOneMinutePercent": 70.9,
+        "withinTwoMinutesPercent": 91,
         "delayedThreeMinutes": {
-          "accuracyPercent": 93.8,
-          "precision": 0.925,
-          "recall": 0.654,
-          "f1": 0.766,
+          "accuracyPercent": 92.6,
+          "precision": 0.972,
+          "recall": 0.619,
+          "f1": 0.756,
           "confusionMatrix": {
-            "truePositive": 123,
-            "trueNegative": 1002,
-            "falsePositive": 10,
-            "falseNegative": 65
+            "truePositive": 138,
+            "trueNegative": 973,
+            "falsePositive": 4,
+            "falseNegative": 85
           }
         }
       },
@@ -465,7 +465,7 @@
     "status": "ready",
     "algorithm": "prequential-hierarchical-calibration",
     "experimental": true,
-    "scoredJourneyCount": 297382,
+    "scoredJourneyCount": 296859,
     "minimumExamples": 30,
     "deployed": false,
     "predictionRangeMinutes": [
@@ -474,47 +474,47 @@
     ],
     "state": {
       "global": {
-        "count": 297382,
-        "sum": 149653.25000004683,
-        "sumSquares": 865059.9119443294
+        "count": 296859,
+        "sum": 152051.18333337593,
+        "sumSquares": 928506.9124998605
       },
       "lines": {
-        "U6": {
-          "count": 70260,
-          "sum": 19330.942984251644,
-          "sumSquares": 261417.73389000143
+        "U1": {
+          "count": 71660,
+          "sum": 4589.350781565855,
+          "sumSquares": 315127.57833507494
         },
         "U4": {
-          "count": 52282,
-          "sum": -12800.050163484859,
-          "sumSquares": 105996.53001567497
-        },
-        "U3": {
-          "count": 51225,
-          "sum": -7876.592417955664,
-          "sumSquares": 99368.13063772365
+          "count": 52061,
+          "sum": -12132.842757846072,
+          "sumSquares": 108762.79120647589
         },
         "U2": {
-          "count": 51621,
-          "sum": 85.52791004004344,
-          "sumSquares": 84844.29972197294
+          "count": 51403,
+          "sum": 963.3120341265186,
+          "sumSquares": 89574.39649894125
         },
-        "U1": {
-          "count": 71994,
-          "sum": 2286.895839193243,
-          "sumSquares": 238464.7089829766
+        "U3": {
+          "count": 51407,
+          "sum": -9052.734795649198,
+          "sumSquares": 77479.86657156894
+        },
+        "U6": {
+          "count": 70328,
+          "sum": 19078.92223883997,
+          "sumSquares": 259976.7459059196
         }
       },
       "contexts": {
         "normal": {
-          "count": 296831,
-          "sum": -10048.615512349366,
-          "sumSquares": 780710.7442953133
+          "count": 296295,
+          "sum": -14663.558211395237,
+          "sumSquares": 841095.4361491437
         },
         "incident": {
-          "count": 551,
-          "sum": -4.878449880770111,
-          "sumSquares": 621.6496607739682
+          "count": 564,
+          "sum": -31.882679154391504,
+          "sumSquares": 636.691907087021
         }
       }
     }
