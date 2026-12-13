@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T18:51:11.616Z",
+  "generatedAt": "2026-12-13T18:23:29.564Z",
   "production": {
     "stage": "monitored-production",
     "modelIds": [
@@ -14,26 +14,26 @@
     "policy": "Guarded live baselines are visible in the app with confidence, evidence and safe fallback; chronological validation continues independently."
   },
   "data": {
-    "observationRows": 1564005,
-    "labelledDelayRows": 1564005,
-    "headwayEvents": 3426,
-    "recoveredHeadwayEvents": 1469,
+    "observationRows": 1563592,
+    "labelledDelayRows": 1563592,
+    "headwayEvents": 3359,
+    "recoveredHeadwayEvents": 1452,
     "contextRows": 672,
     "weatherRows": 672,
     "weatherJoinedExamples": 0,
-    "etaCrossStationRows": 588251,
+    "etaCrossStationRows": 588264,
     "crowdingProxyExamples": 22864,
-    "cancellationProxyExamples": 958,
-    "eventPressureExamples": 16604,
-    "transferOpportunityExamples": 1564005,
+    "cancellationProxyExamples": 943,
+    "eventPressureExamples": 16311,
+    "transferOpportunityExamples": 1563592,
     "calendarDays": 31,
     "coverageDays": 30.3,
     "lineCounts": {
-      "U1": 372905,
-      "U2": 269161,
-      "U3": 267741,
-      "U4": 283762,
-      "U6": 370436
+      "U1": 372691,
+      "U2": 269491,
+      "U3": 267583,
+      "U4": 283622,
+      "U6": 370205
     }
   },
   "summary": {
@@ -59,43 +59,43 @@
         "incidents"
       ],
       "status": "candidate",
-      "trainingExamples": 1564005,
+      "trainingExamples": 1563592,
       "holdoutExamples": 1200,
       "scores": {
-        "maeMinutes": 0.72,
-        "rmseMinutes": 1.52
+        "maeMinutes": 0.74,
+        "rmseMinutes": 1.7
       },
       "blocker": null,
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": {
         "method": "empirical line profile pending horizon-specific ridge",
         "lineProfiles": {
           "U1": {
-            "samples": 372905,
-            "mean": 2.73,
-            "standardDeviation": 8.42,
-            "p50": 0.27,
-            "p90": 9.9,
+            "samples": 372691,
+            "mean": 2.72,
+            "standardDeviation": 8.47,
+            "p50": 0.25,
+            "p90": 9.92,
             "line": "U1"
           },
           "U2": {
-            "samples": 269161,
-            "mean": 2.11,
-            "standardDeviation": 5.97,
-            "p50": 0.7,
-            "p90": 5.7,
+            "samples": 269491,
+            "mean": 2.17,
+            "standardDeviation": 6.24,
+            "p50": 0.72,
+            "p90": 5.78,
             "line": "U2"
           },
           "U3": {
-            "samples": 267741,
+            "samples": 267583,
             "mean": 0.56,
-            "standardDeviation": 3.05,
+            "standardDeviation": 3.07,
             "p50": 0,
             "p90": 2.07,
             "line": "U3"
           },
           "U4": {
-            "samples": 283762,
+            "samples": 283622,
             "mean": 1.43,
             "standardDeviation": 4.73,
             "p50": 0.07,
@@ -103,11 +103,11 @@
             "line": "U4"
           },
           "U6": {
-            "samples": 370436,
+            "samples": 370205,
             "mean": 3.19,
             "standardDeviation": 8.36,
             "p50": 0,
-            "p90": 10.17,
+            "p90": 10.15,
             "line": "U6"
           }
         }
@@ -136,53 +136,53 @@
         "observation age"
       ],
       "status": "candidate",
-      "trainingExamples": 588251,
+      "trainingExamples": 588264,
       "holdoutExamples": 0,
       "scores": null,
       "blocker": "Journey keys are inferred from timetable fields; stable vehicle IDs would improve validation.",
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": {
         "method": "empirical ETA distribution",
         "lineProfiles": {
           "U1": {
-            "samples": 372905,
-            "mean": 430.31,
-            "standardDeviation": 267.23,
+            "samples": 372691,
+            "mean": 430.19,
+            "standardDeviation": 267.27,
             "p50": 424,
             "p90": 801,
             "line": "U1",
             "unit": "seconds"
           },
           "U2": {
-            "samples": 269161,
-            "mean": 437.96,
-            "standardDeviation": 267.88,
+            "samples": 269491,
+            "mean": 438.11,
+            "standardDeviation": 267.89,
             "p50": 439,
             "p90": 812,
             "line": "U2",
             "unit": "seconds"
           },
           "U3": {
-            "samples": 267741,
-            "mean": 437.43,
-            "standardDeviation": 269.01,
+            "samples": 267583,
+            "mean": 437.4,
+            "standardDeviation": 269.03,
             "p50": 440,
             "p90": 815,
             "line": "U3",
             "unit": "seconds"
           },
           "U4": {
-            "samples": 283762,
-            "mean": 441.93,
-            "standardDeviation": 267.29,
+            "samples": 283622,
+            "mean": 441.92,
+            "standardDeviation": 267.3,
             "p50": 443,
             "p90": 803,
             "line": "U4",
             "unit": "seconds"
           },
           "U6": {
-            "samples": 370436,
-            "mean": 432.3,
+            "samples": 370205,
+            "mean": 432.37,
             "standardDeviation": 266.75,
             "p50": 430,
             "p90": 801,
@@ -206,54 +206,54 @@
         "vehicle identity"
       ],
       "status": "candidate",
-      "trainingExamples": 1186,
+      "trainingExamples": 1171,
       "holdoutExamples": 0,
       "scores": null,
       "blocker": null,
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": {
         "method": "platform-observation profile",
         "lineProfiles": {
           "U1": {
-            "samples": 282,
-            "mean": 11.61,
-            "standardDeviation": 16.84,
+            "samples": 276,
+            "mean": 11.63,
+            "standardDeviation": 17.02,
             "p50": 9,
             "p90": 12,
             "line": "U1",
             "unit": "seconds"
           },
           "U2": {
-            "samples": 187,
-            "mean": 13.29,
-            "standardDeviation": 19.97,
+            "samples": 184,
+            "mean": 13.09,
+            "standardDeviation": 19.81,
             "p50": 10,
             "p90": 13,
             "line": "U2",
             "unit": "seconds"
           },
           "U3": {
-            "samples": 236,
-            "mean": 18.64,
-            "standardDeviation": 32.42,
-            "p50": 11.5,
+            "samples": 234,
+            "mean": 18.93,
+            "standardDeviation": 32.6,
+            "p50": 12,
             "p90": 23,
             "line": "U3",
             "unit": "seconds"
           },
           "U4": {
-            "samples": 207,
-            "mean": 14.49,
-            "standardDeviation": 18.14,
+            "samples": 209,
+            "mean": 14.45,
+            "standardDeviation": 18.07,
             "p50": 10,
             "p90": 13,
             "line": "U4",
             "unit": "seconds"
           },
           "U6": {
-            "samples": 274,
-            "mean": 13.91,
-            "standardDeviation": 22.44,
+            "samples": 268,
+            "mean": 14.21,
+            "standardDeviation": 23.34,
             "p50": 10,
             "p90": 13,
             "line": "U6",
@@ -276,54 +276,54 @@
         "recent event history"
       ],
       "status": "candidate",
-      "trainingExamples": 3426,
+      "trainingExamples": 3359,
       "holdoutExamples": 0,
       "scores": null,
       "blocker": null,
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": {
         "method": "empirical event interval profile",
         "lineProfiles": {
           "U1": {
-            "samples": 996,
-            "mean": 170.94,
-            "standardDeviation": 184.6,
-            "p50": 90,
-            "p90": 500.5,
+            "samples": 965,
+            "mean": 172.42,
+            "standardDeviation": 186.35,
+            "p50": 91,
+            "p90": 515,
             "line": "U1",
             "unit": "seconds"
           },
           "U2": {
-            "samples": 718,
-            "mean": 238.53,
-            "standardDeviation": 212.34,
-            "p50": 109.5,
-            "p90": 546,
+            "samples": 703,
+            "mean": 237.99,
+            "standardDeviation": 212.6,
+            "p50": 109,
+            "p90": 548.4,
             "line": "U2",
             "unit": "seconds"
           },
           "U3": {
-            "samples": 508,
-            "mean": 197.68,
-            "standardDeviation": 176.31,
+            "samples": 500,
+            "mean": 200.1,
+            "standardDeviation": 177.9,
             "p50": 99,
-            "p90": 459,
+            "p90": 460,
             "line": "U3",
             "unit": "seconds"
           },
           "U4": {
-            "samples": 414,
-            "mean": 260.29,
-            "standardDeviation": 193.7,
+            "samples": 412,
+            "mean": 260.01,
+            "standardDeviation": 193.29,
             "p50": 110,
             "p90": 493,
             "line": "U4",
             "unit": "seconds"
           },
           "U6": {
-            "samples": 790,
-            "mean": 155.22,
-            "standardDeviation": 156.2,
+            "samples": 779,
+            "mean": 156.04,
+            "standardDeviation": 157.14,
             "p50": 96,
             "p90": 469,
             "line": "U6",
@@ -353,54 +353,54 @@
         "headway duration"
       ],
       "status": "candidate",
-      "trainingExamples": 1469,
+      "trainingExamples": 1452,
       "holdoutExamples": 0,
       "scores": null,
       "blocker": null,
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": {
         "method": "empirical recovery-duration profile",
         "lineProfiles": {
           "U1": {
-            "samples": 433,
-            "mean": 137514.17,
-            "standardDeviation": 81943.09,
+            "samples": 417,
+            "mean": 137131.13,
+            "standardDeviation": 83124.65,
             "p50": 95535,
             "p90": 217342,
             "line": "U1",
             "unit": "seconds"
           },
           "U2": {
-            "samples": 301,
-            "mean": 125719.85,
-            "standardDeviation": 57577.91,
-            "p50": 92570,
+            "samples": 305,
+            "mean": 123393.17,
+            "standardDeviation": 57259.12,
+            "p50": 88984,
             "p90": 217342,
             "line": "U2",
             "unit": "seconds"
           },
           "U3": {
             "samples": 197,
-            "mean": 125449.97,
-            "standardDeviation": 74820.18,
+            "mean": 126294,
+            "standardDeviation": 75330.26,
             "p50": 90042,
             "p90": 256976,
             "line": "U3",
             "unit": "seconds"
           },
           "U4": {
-            "samples": 192,
-            "mean": 123894.41,
-            "standardDeviation": 53465.14,
+            "samples": 194,
+            "mean": 124332.91,
+            "standardDeviation": 53362.07,
             "p50": 95535,
             "p90": 217342,
             "line": "U4",
             "unit": "seconds"
           },
           "U6": {
-            "samples": 346,
-            "mean": 140980.56,
-            "standardDeviation": 71472.06,
+            "samples": 339,
+            "mean": 141065.64,
+            "standardDeviation": 71348.95,
             "p50": 113145,
             "p90": 217342,
             "line": "U6",
@@ -422,41 +422,41 @@
         "headway events"
       ],
       "status": "candidate",
-      "trainingExamples": 1564005,
+      "trainingExamples": 1563592,
       "holdoutExamples": 0,
       "scores": null,
       "blocker": null,
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": {
         "method": "incident-overlap profile",
         "incidentEpisodes": 3086,
         "lineProfiles": {
           "U1": {
-            "samples": 372905,
-            "mean": 2.73,
-            "standardDeviation": 8.42,
-            "p50": 0.27,
-            "p90": 9.9,
+            "samples": 372691,
+            "mean": 2.72,
+            "standardDeviation": 8.47,
+            "p50": 0.25,
+            "p90": 9.92,
             "line": "U1"
           },
           "U2": {
-            "samples": 269161,
-            "mean": 2.11,
-            "standardDeviation": 5.97,
-            "p50": 0.7,
-            "p90": 5.7,
+            "samples": 269491,
+            "mean": 2.17,
+            "standardDeviation": 6.24,
+            "p50": 0.72,
+            "p90": 5.78,
             "line": "U2"
           },
           "U3": {
-            "samples": 267741,
+            "samples": 267583,
             "mean": 0.56,
-            "standardDeviation": 3.05,
+            "standardDeviation": 3.07,
             "p50": 0,
             "p90": 2.07,
             "line": "U3"
           },
           "U4": {
-            "samples": 283762,
+            "samples": 283622,
             "mean": 1.43,
             "standardDeviation": 4.73,
             "p50": 0.07,
@@ -464,11 +464,11 @@
             "line": "U4"
           },
           "U6": {
-            "samples": 370436,
+            "samples": 370205,
             "mean": 3.19,
             "standardDeviation": 8.36,
             "p50": 0,
-            "p90": 10.17,
+            "p90": 10.15,
             "line": "U6"
           }
         }
@@ -487,43 +487,43 @@
         "station"
       ],
       "status": "candidate",
-      "trainingExamples": 1564005,
+      "trainingExamples": 1563592,
       "holdoutExamples": 1200,
       "scores": {
-        "accuracyPercent": 93.9,
-        "f1": 0.818
+        "accuracyPercent": 94.8,
+        "f1": 0.852
       },
       "blocker": null,
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": {
         "method": "empirical threshold profile",
         "lineProfiles": {
           "U1": {
-            "samples": 372905,
-            "mean": 2.73,
-            "standardDeviation": 8.42,
-            "p50": 0.27,
-            "p90": 9.9,
+            "samples": 372691,
+            "mean": 2.72,
+            "standardDeviation": 8.47,
+            "p50": 0.25,
+            "p90": 9.92,
             "line": "U1"
           },
           "U2": {
-            "samples": 269161,
-            "mean": 2.11,
-            "standardDeviation": 5.97,
-            "p50": 0.7,
-            "p90": 5.7,
+            "samples": 269491,
+            "mean": 2.17,
+            "standardDeviation": 6.24,
+            "p50": 0.72,
+            "p90": 5.78,
             "line": "U2"
           },
           "U3": {
-            "samples": 267741,
+            "samples": 267583,
             "mean": 0.56,
-            "standardDeviation": 3.05,
+            "standardDeviation": 3.07,
             "p50": 0,
             "p90": 2.07,
             "line": "U3"
           },
           "U4": {
-            "samples": 283762,
+            "samples": 283622,
             "mean": 1.43,
             "standardDeviation": 4.73,
             "p50": 0.07,
@@ -531,11 +531,11 @@
             "line": "U4"
           },
           "U6": {
-            "samples": 370436,
+            "samples": 370205,
             "mean": 3.19,
             "standardDeviation": 8.36,
             "p50": 0,
-            "p90": 10.17,
+            "p90": 10.15,
             "line": "U6"
           }
         }
@@ -554,42 +554,42 @@
         "time of day"
       ],
       "status": "candidate",
-      "trainingExamples": 1564005,
+      "trainingExamples": 1563592,
       "holdoutExamples": 0,
       "scores": {
-        "withinOneMinutePercent": 82.3
+        "withinOneMinutePercent": 81.3
       },
       "blocker": null,
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": {
         "method": "empirical quantiles",
         "lineProfiles": {
           "U1": {
-            "samples": 372905,
-            "mean": 2.73,
-            "standardDeviation": 8.42,
-            "p50": 0.27,
-            "p90": 9.9,
+            "samples": 372691,
+            "mean": 2.72,
+            "standardDeviation": 8.47,
+            "p50": 0.25,
+            "p90": 9.92,
             "line": "U1"
           },
           "U2": {
-            "samples": 269161,
-            "mean": 2.11,
-            "standardDeviation": 5.97,
-            "p50": 0.7,
-            "p90": 5.7,
+            "samples": 269491,
+            "mean": 2.17,
+            "standardDeviation": 6.24,
+            "p50": 0.72,
+            "p90": 5.78,
             "line": "U2"
           },
           "U3": {
-            "samples": 267741,
+            "samples": 267583,
             "mean": 0.56,
-            "standardDeviation": 3.05,
+            "standardDeviation": 3.07,
             "p50": 0,
             "p90": 2.07,
             "line": "U3"
           },
           "U4": {
-            "samples": 283762,
+            "samples": 283622,
             "mean": 1.43,
             "standardDeviation": 4.73,
             "p50": 0.07,
@@ -597,11 +597,11 @@
             "line": "U4"
           },
           "U6": {
-            "samples": 370436,
+            "samples": 370205,
             "mean": 3.19,
             "standardDeviation": 8.36,
             "p50": 0,
-            "p90": 10.17,
+            "p90": 10.15,
             "line": "U6"
           }
         }
@@ -626,40 +626,40 @@
         "line and station"
       ],
       "status": "candidate",
-      "trainingExamples": 1564005,
+      "trainingExamples": 1563592,
       "holdoutExamples": 0,
       "scores": null,
       "blocker": null,
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": {
         "method": "line on-time profile",
         "lineProfiles": {
           "U1": {
-            "samples": 372905,
-            "mean": 2.73,
-            "standardDeviation": 8.42,
-            "p50": 0.27,
-            "p90": 9.9,
+            "samples": 372691,
+            "mean": 2.72,
+            "standardDeviation": 8.47,
+            "p50": 0.25,
+            "p90": 9.92,
             "line": "U1"
           },
           "U2": {
-            "samples": 269161,
-            "mean": 2.11,
-            "standardDeviation": 5.97,
-            "p50": 0.7,
-            "p90": 5.7,
+            "samples": 269491,
+            "mean": 2.17,
+            "standardDeviation": 6.24,
+            "p50": 0.72,
+            "p90": 5.78,
             "line": "U2"
           },
           "U3": {
-            "samples": 267741,
+            "samples": 267583,
             "mean": 0.56,
-            "standardDeviation": 3.05,
+            "standardDeviation": 3.07,
             "p50": 0,
             "p90": 2.07,
             "line": "U3"
           },
           "U4": {
-            "samples": 283762,
+            "samples": 283622,
             "mean": 1.43,
             "standardDeviation": 4.73,
             "p50": 0.07,
@@ -667,11 +667,11 @@
             "line": "U4"
           },
           "U6": {
-            "samples": 370436,
+            "samples": 370205,
             "mean": 3.19,
             "standardDeviation": 8.36,
             "p50": 0,
-            "p90": 10.17,
+            "p90": 10.15,
             "line": "U6"
           }
         }
@@ -697,11 +697,11 @@
         "official notices"
       ],
       "status": "collecting-labels",
-      "trainingExamples": 958,
+      "trainingExamples": 943,
       "holdoutExamples": 0,
       "scores": null,
       "blocker": "Gap events are being collected as a proxy; a complete scheduled-versus-observed feed is still required for true cancellation labels.",
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": null
     },
     {
@@ -722,7 +722,7 @@
       "holdoutExamples": 0,
       "scores": null,
       "blocker": "Station-hour service pressure is collected, but no validated passenger-count label is available.",
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": null
     },
     {
@@ -742,7 +742,7 @@
       "holdoutExamples": 0,
       "scores": null,
       "blocker": "Waiting for timestamp-aligned weather and delay observations.",
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": null,
       "production": {
         "stage": "monitored-production",
@@ -764,11 +764,11 @@
         "delay labels"
       ],
       "status": "collecting-labels",
-      "trainingExamples": 16604,
+      "trainingExamples": 16311,
       "holdoutExamples": 0,
       "scores": null,
       "blocker": "Active official incident/event overlap is collected as a proxy; attendance or ridership labels are not available.",
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": null
     },
     {
@@ -783,11 +783,11 @@
         "opt-in outcome feedback"
       ],
       "status": "collecting-labels",
-      "trainingExamples": 1564005,
+      "trainingExamples": 1563592,
       "holdoutExamples": 0,
       "scores": null,
       "blocker": "Transfer opportunities are collected, but actual passenger outcomes require opt-in feedback or an operator connection feed.",
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": null
     },
     {
@@ -802,53 +802,53 @@
         "position confidence"
       ],
       "status": "candidate",
-      "trainingExamples": 1564005,
+      "trainingExamples": 1563592,
       "holdoutExamples": 0,
       "scores": null,
       "blocker": null,
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": {
         "method": "robust interval profile",
         "lineProfiles": {
           "U1": {
-            "samples": 372905,
-            "mean": 430.31,
-            "standardDeviation": 267.23,
+            "samples": 372691,
+            "mean": 430.19,
+            "standardDeviation": 267.27,
             "p50": 424,
             "p90": 801,
             "line": "U1",
             "unit": "seconds"
           },
           "U2": {
-            "samples": 269161,
-            "mean": 437.96,
-            "standardDeviation": 267.88,
+            "samples": 269491,
+            "mean": 438.11,
+            "standardDeviation": 267.89,
             "p50": 439,
             "p90": 812,
             "line": "U2",
             "unit": "seconds"
           },
           "U3": {
-            "samples": 267741,
-            "mean": 437.43,
-            "standardDeviation": 269.01,
+            "samples": 267583,
+            "mean": 437.4,
+            "standardDeviation": 269.03,
             "p50": 440,
             "p90": 815,
             "line": "U3",
             "unit": "seconds"
           },
           "U4": {
-            "samples": 283762,
-            "mean": 441.93,
-            "standardDeviation": 267.29,
+            "samples": 283622,
+            "mean": 441.92,
+            "standardDeviation": 267.3,
             "p50": 443,
             "p90": 803,
             "line": "U4",
             "unit": "seconds"
           },
           "U6": {
-            "samples": 370436,
-            "mean": 432.3,
+            "samples": 370205,
+            "mean": 432.37,
             "standardDeviation": 266.75,
             "p50": 430,
             "p90": 801,
@@ -878,40 +878,40 @@
         "line history"
       ],
       "status": "candidate",
-      "trainingExamples": 1564005,
+      "trainingExamples": 1563592,
       "holdoutExamples": 0,
       "scores": null,
       "blocker": null,
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": {
         "method": "residual coverage profile",
         "lineProfiles": {
           "U1": {
-            "samples": 372905,
-            "mean": 2.73,
-            "standardDeviation": 8.42,
-            "p50": 0.27,
-            "p90": 9.9,
+            "samples": 372691,
+            "mean": 2.72,
+            "standardDeviation": 8.47,
+            "p50": 0.25,
+            "p90": 9.92,
             "line": "U1"
           },
           "U2": {
-            "samples": 269161,
-            "mean": 2.11,
-            "standardDeviation": 5.97,
-            "p50": 0.7,
-            "p90": 5.7,
+            "samples": 269491,
+            "mean": 2.17,
+            "standardDeviation": 6.24,
+            "p50": 0.72,
+            "p90": 5.78,
             "line": "U2"
           },
           "U3": {
-            "samples": 267741,
+            "samples": 267583,
             "mean": 0.56,
-            "standardDeviation": 3.05,
+            "standardDeviation": 3.07,
             "p50": 0,
             "p90": 2.07,
             "line": "U3"
           },
           "U4": {
-            "samples": 283762,
+            "samples": 283622,
             "mean": 1.43,
             "standardDeviation": 4.73,
             "p50": 0.07,
@@ -919,11 +919,11 @@
             "line": "U4"
           },
           "U6": {
-            "samples": 370436,
+            "samples": 370205,
             "mean": 3.19,
             "standardDeviation": 8.36,
             "p50": 0,
-            "p90": 10.17,
+            "p90": 10.15,
             "line": "U6"
           }
         }
@@ -944,17 +944,16 @@
       "holdoutExamples": 0,
       "scores": null,
       "blocker": "The current ÖBB source provides timetable/open-data archives, not a live vehicle-delay feed for this app.",
-      "evidence": "1564005 observations across 31 calendar days",
+      "evidence": "1563592 observations across 31 calendar days",
       "fittedParameters": null
     }
   ],
   "validation": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-12T18:51:57.159Z",
+    "generatedAt": "2026-12-13T18:24:13.551Z",
     "methodology": "chronological holdout by calendar day; newest day(s) are never used to fit the reported baseline",
     "split": {
       "trainingDays": [
-        "2026-11-12",
         "2026-11-13",
         "2026-11-14",
         "2026-11-15",
@@ -977,87 +976,88 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-06"
       ],
       "holdoutDays": [
-        "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ],
-      "trainingRows": 1064495,
-      "holdoutRows": 499510
+      "trainingRows": 1063771,
+      "holdoutRows": 499821
     },
     "models": {
       "multi-horizon-delay": {
         "status": "validated-baseline",
-        "samples": 499510,
-        "maeMinutes": 2.05,
-        "rmseMinutes": 5.92,
+        "samples": 499821,
+        "maeMinutes": 2.075,
+        "rmseMinutes": 6.065,
         "note": "Uses a per-line historical median; the deployed ridge model remains the production delay model."
       },
       "delay-severity": {
         "status": "validated-baseline",
-        "samples": 499510,
-        "accuracyPercent": 69.9,
-        "macroF1": 0.206
+        "samples": 499821,
+        "accuracyPercent": 69.6,
+        "macroF1": 0.205
       },
       "delay-bands": {
         "status": "validated-baseline",
-        "samples": 499510,
+        "samples": 499821,
         "p10ToP90CoveragePercent": 82.1,
         "meanIntervalWidthMinutes": 8.14
       },
       "route-reliability": {
         "status": "validated-descriptive",
-        "samples": 499510,
+        "samples": 499821,
         "lines": [
           {
             "line": "U1",
-            "trainingOnTimeRate": 0.59,
-            "holdoutOnTimeRate": 0.628,
-            "samples": 118328
+            "trainingOnTimeRate": 0.592,
+            "holdoutOnTimeRate": 0.627,
+            "samples": 118097
           },
           {
             "line": "U2",
-            "trainingOnTimeRate": 0.548,
-            "holdoutOnTimeRate": 0.578,
-            "samples": 86204
+            "trainingOnTimeRate": 0.546,
+            "holdoutOnTimeRate": 0.563,
+            "samples": 86379
           },
           {
             "line": "U3",
             "trainingOnTimeRate": 0.812,
-            "holdoutOnTimeRate": 0.836,
-            "samples": 85901
+            "holdoutOnTimeRate": 0.835,
+            "samples": 85665
           },
           {
             "line": "U4",
-            "trainingOnTimeRate": 0.708,
-            "holdoutOnTimeRate": 0.73,
-            "samples": 91749
+            "trainingOnTimeRate": 0.706,
+            "holdoutOnTimeRate": 0.727,
+            "samples": 92447
           },
           {
             "line": "U6",
             "trainingOnTimeRate": 0.632,
-            "holdoutOnTimeRate": 0.738,
-            "samples": 117328
+            "holdoutOnTimeRate": 0.735,
+            "samples": 117233
           }
         ]
       },
       "headway-bunching": {
         "status": "validated-descriptive",
-        "eventSamples": 858,
-        "gapEvents": 337,
-        "bunchEvents": 521,
+        "eventSamples": 762,
+        "gapEvents": 353,
+        "bunchEvents": 409,
         "note": "Event lifecycle coverage is reported; a precision/recall score needs a complete no-event label stream."
       },
       "recovery-duration": {
         "status": "validated-descriptive",
-        "recoveredEventSamples": 377,
-        "medianRecoveryMinutes": 1568.27
+        "recoveredEventSamples": 335,
+        "medianRecoveryMinutes": 1592.25
       }
     }
   }
