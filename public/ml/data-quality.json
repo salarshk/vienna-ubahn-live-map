@@ -1,33 +1,33 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T09:53:56.531Z",
+  "generatedAt": "2026-12-20T09:56:18.147Z",
   "status": "healthy",
   "sources": {
     "ubahn": {
       "files": 51,
-      "rows": 1532229,
+      "rows": 1540988,
       "stations": 99,
-      "liveRows": 1532229,
-      "earliest": 1795089987152,
-      "latest": 1797673849454,
-      "ageMinutes": 3
+      "liveRows": 1540988,
+      "earliest": 1795176077879,
+      "latest": 1797760365743,
+      "ageMinutes": 4
     },
     "workerSnapshots": {
-      "snapshots": 5372,
-      "rows": 6939957,
-      "earliest": 1795910439392,
-      "latest": 1797673539744,
-      "ageMinutes": 8
+      "snapshots": 5374,
+      "rows": 6980418,
+      "earliest": 1796006739424,
+      "latest": 1797760239786,
+      "ageMinutes": 6
     },
     "mobilityContextWorker": {
-      "snapshots": 22149,
+      "snapshots": 22437,
       "rows": 0,
       "earliest": 1790952036650,
-      "latest": 1797673376518,
-      "ageMinutes": 11
+      "latest": 1797759776470,
+      "ageMinutes": 13
     },
     "mobilityContextCollector": {
-      "snapshots": 84,
+      "snapshots": 85,
       "rows": 0,
       "earliest": null,
       "latest": null,
@@ -40,7 +40,7 @@
       "liveRows": 0,
       "earliest": 1788998400000,
       "latest": 1791414000000,
-      "ageMinutes": 104334
+      "ageMinutes": 105776
     },
     "sbahn": {
       "status": "blocked-live-source",
@@ -51,14 +51,14 @@
     "status": "ok",
     "stationsRequested": 469,
     "stationsSuccessful": 469,
-    "rowsCollected": 681
+    "rowsCollected": 615
   },
   "labels": {
-    "delayActual": 1532229,
+    "delayActual": 1540988,
     "trafficJam": 0,
-    "incidentContext": 16431,
+    "incidentContext": 15935,
     "exactGps": 0,
-    "crowdProxy": 1532229,
+    "crowdProxy": 1540988,
     "cancellation": "not available",
     "transferOutcome": "not available",
     "eventAttendance": "not available"
