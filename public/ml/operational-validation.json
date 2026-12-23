@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T10:49:05.549Z",
+  "generatedAt": "2026-12-23T10:36:42.559Z",
   "methodology": "chronological holdout by calendar day; newest day(s) are never used to fit the reported baseline",
   "split": {
     "trainingDays": [
-      "2026-11-22",
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
@@ -14,7 +13,6 @@
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
@@ -27,87 +25,88 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17"
     ],
     "holdoutDays": [
-      "2026-12-16",
-      "2026-12-17",
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
-    "trainingRows": 1051084,
-    "holdoutRows": 479076
+    "trainingRows": 1133821,
+    "holdoutRows": 398702
   },
   "models": {
     "multi-horizon-delay": {
       "status": "validated-baseline",
-      "samples": 479076,
-      "maeMinutes": 1.538,
-      "rmseMinutes": 3.956,
+      "samples": 398702,
+      "maeMinutes": 2.47,
+      "rmseMinutes": 6.983,
       "note": "Uses a per-line historical median; the deployed ridge model remains the production delay model."
     },
     "delay-severity": {
       "status": "validated-baseline",
-      "samples": 479076,
-      "accuracyPercent": 71.1,
-      "macroF1": 0.208
+      "samples": 398702,
+      "accuracyPercent": 70.7,
+      "macroF1": 0.207
     },
     "delay-bands": {
       "status": "validated-baseline",
-      "samples": 479076,
-      "p10ToP90CoveragePercent": 83.7,
-      "meanIntervalWidthMinutes": 7.61
+      "samples": 398702,
+      "p10ToP90CoveragePercent": 79.8,
+      "meanIntervalWidthMinutes": 7.01
     },
     "route-reliability": {
       "status": "validated-descriptive",
-      "samples": 479076,
+      "samples": 398702,
       "lines": [
         {
           "line": "U1",
-          "trainingOnTimeRate": 0.657,
-          "holdoutOnTimeRate": 0.687,
-          "samples": 113693
+          "trainingOnTimeRate": 0.641,
+          "holdoutOnTimeRate": 0.769,
+          "samples": 92909
         },
         {
           "line": "U2",
-          "trainingOnTimeRate": 0.53,
-          "holdoutOnTimeRate": 0.529,
-          "samples": 82301
+          "trainingOnTimeRate": 0.509,
+          "holdoutOnTimeRate": 0.513,
+          "samples": 69068
         },
         {
           "line": "U3",
-          "trainingOnTimeRate": 0.748,
-          "holdoutOnTimeRate": 0.707,
-          "samples": 84009
+          "trainingOnTimeRate": 0.7,
+          "holdoutOnTimeRate": 0.771,
+          "samples": 69267
         },
         {
           "line": "U4",
-          "trainingOnTimeRate": 0.716,
-          "holdoutOnTimeRate": 0.78,
-          "samples": 88091
+          "trainingOnTimeRate": 0.717,
+          "holdoutOnTimeRate": 0.714,
+          "samples": 74625
         },
         {
           "line": "U6",
-          "trainingOnTimeRate": 0.673,
-          "holdoutOnTimeRate": 0.817,
-          "samples": 110982
+          "trainingOnTimeRate": 0.714,
+          "holdoutOnTimeRate": 0.738,
+          "samples": 92833
         }
       ]
     },
     "headway-bunching": {
       "status": "validated-descriptive",
-      "eventSamples": 452,
-      "gapEvents": 150,
-      "bunchEvents": 302,
+      "eventSamples": 447,
+      "gapEvents": 159,
+      "bunchEvents": 288,
       "note": "Event lifecycle coverage is reported; a precision/recall score needs a complete no-event label stream."
     },
     "recovery-duration": {
       "status": "validated-descriptive",
-      "recoveredEventSamples": 169,
-      "medianRecoveryMinutes": 1511.03
+      "recoveredEventSamples": 177,
+      "medianRecoveryMinutes": 1441.93
     }
   }
 }
